@@ -1,0 +1,10 @@
+mainmenu "Say_hello config option"
+
+source "Kconfig.zephyr"
+
+config SAY_HELLO
+	bool "Basic print test to console"
+	default n # Set the library to be disabled by default
+	depends on PRINTK # Creates dependency
+	help
+		Adds say_hello() API to print basic message to the console
