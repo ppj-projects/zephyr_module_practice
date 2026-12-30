@@ -1,7 +1,5 @@
 mainmenu "Say_hello config option"
 
-source "Kconfig.zephyr"
-
 config SAY_HELLO
 	bool "Basic print test to console"
 	default n # Set the library to be disabled by default

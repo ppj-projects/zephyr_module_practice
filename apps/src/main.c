@@ -13,7 +13,7 @@ LOG_MODULE_REGISTER(say_hello, LOG_LEVEL_INF);
 #define STACK_SIZE 1024
 
 // Define thread priority
-#define THERAD_PRI 1
+#define THREAD_PRI 1
 
 // Define sleep time
 #define SLEEP_TIME_MS 1000
